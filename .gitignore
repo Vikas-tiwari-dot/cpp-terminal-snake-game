@@ -1,0 +1,6 @@
+build/
+cmake-build-*/
+record.dat
+.DS_Store
+*.o
+*.dSYM/
